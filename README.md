@@ -43,6 +43,10 @@ npm run dev
 | `index.html` | the page |
 | `package.json` | scripts and packages |
 
+## Design credit
+
+Design: [Gradient – 3D Studio Website](https://www.figma.com/community/file/1568346209146994724) by **Oussama Jaafar**, from Figma Community, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed and turned into a working site in code.
+
 ## Author
 
 Soheil Sohrabi, web designer and developer in Coventry, UK: [soheilsohrabi.com](https://soheilsohrabi.com)
