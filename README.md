@@ -25,21 +25,23 @@ Vue 3, Three.js, Vite
 
 ## Run it on your computer
 
-There is nothing to install. Serve the folder with any static server, then open the address it prints:
+You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
-npx serve .
+npm install
+npm run dev
 ```
 
-This repository holds the finished site that Vue produced, ready to host. The scripts in it are compiled.
+`npm run build` makes the finished site in `dist`.
 
 ## Files
 
 | | |
 |---|---|
-| `assets/` | built scripts and styles |
-| `img/` | images |
+| `src/` | source code |
+| `public/` | images and icons |
 | `index.html` | the page |
+| `package.json` | scripts and packages |
 
 ## Author
 
